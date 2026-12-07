@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Delete Account &amp; Data — Power to the Wrist (FixedItLabs)</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #0d1117;
+      --card: #161b22;
+      --text: #e6edf3;
+      --muted: #8b949e;
+      --accent: #58a6ff;
+      --border: #30363d;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f6f8fa;
+        --card: #ffffff;
+        --text: #1f2328;
+        --muted: #656d76;
+        --accent: #0969da;
+        --border: #d0d7de;
+      }
+    }
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 28px 24px;
+    }
+    h1 { margin-top: 0; font-size: 1.75rem; }
+    h2 { margin-top: 1.5rem; font-size: 1.15rem; color: var(--accent); }
+    .meta { color: var(--muted); font-size: 0.9rem; margin-bottom: 1.25rem; }
+    code {
+      background: rgba(110, 118, 129, 0.15);
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Account &amp; Data Deletion — Power to the Wrist: Watch Key</h1>
+    <p class="meta">
+      Developer: <strong>FixedItLabs</strong> • Package: <code>power.to.the.wrist</code> •
+      Contact: <a href="mailto:fixeditlabs@gmail.com">fixeditlabs@gmail.com</a>
+    </p>
+
+    <p>
+      If you used optional <strong>Cloud Pro</strong> or <strong>Cloud Ultra</strong> in
+      <strong>Power to the Wrist: Watch Key</strong> by <strong>FixedItLabs</strong>, you can
+      disconnect your Tesla account and request permanent deletion of your cloud account and
+      associated telemetry data at any time.
+    </p>
+
+    <h2>Steps to Request Account &amp; Data Deletion</h2>
+    <ol>
+      <li><strong>Disconnect In-App (Immediate Local Removal):</strong> Open the <strong>Power to the Wrist</strong> Phone Companion app → go to the <strong>Cloud Pro</strong> tab → tap <strong>Disconnect</strong>. You can also revoke any automation API keys on the <strong>Cloud Ultra</strong> tab and uninstall the Phone and Watch apps to remove all local VINs and BLE/NFC keys.</li>
+      <li><strong>Request Full Cloud Deletion:</strong> Send an email to <a href="mailto:fixeditlabs@gmail.com?subject=Delete%20Power%20to%20the%20Wrist%20Account">fixeditlabs@gmail.com</a> with the subject <code>Delete Power to the Wrist Account</code> and include your enrolled Tesla VIN(s) (or the last 6 characters of your VIN) so we can locate your Cloud Ultra record.</li>
+      <li><strong>Confirmation:</strong> FixedItLabs will permanently delete your cloud records within <strong>7 days</strong> and reply to confirm completion.</li>
+    </ol>
+
+    <h2>Data That Is Permanently Deleted</h2>
+    <ul>
+      <li>Your Cloud Ultra account record and Tesla OAuth subject identifier (<code>tesla_sub</code>).</li>
+      <li>Encrypted Tesla OAuth access and refresh tokens stored in Cloudflare D1.</li>
+      <li>All issued Cloud Ultra automation API keys (<code>ptw_live_...</code>) and optional webhook URLs.</li>
+      <li>All cached vehicle state and daily vehicle health telemetry snapshots (battery %, range, odometer, TPMS PSI, temperature, charging kWh, and firmware history).</li>
+    </ul>
+
+    <h2>Data Kept &amp; Retention Period</h2>
+    <ul>
+      <li><strong>Zero Server Retention After Deletion:</strong> Once your deletion request is processed (within 7 days), FixedItLabs retains <strong>none</strong> of your Tesla tokens, VINs, API keys, or telemetry history.</li>
+      <li><strong>Google Play Billing Records:</strong> Subscription and in-app purchase transaction records are managed and retained by Google Play in accordance with Google's financial/tax retention policies. To cancel a recurring subscription, open the Google Play Store → <strong>Payments &amp; subscriptions</strong>.</li>
+    </ul>
+  </main>
+</body>
+</html>
