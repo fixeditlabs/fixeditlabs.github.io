@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — Power to the Wrist</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #0d1117;
+      --card: #161b22;
+      --text: #e6edf3;
+      --muted: #8b949e;
+      --accent: #58a6ff;
+      --border: #30363d;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f6f8fa;
+        --card: #ffffff;
+        --text: #1f2328;
+        --muted: #656d76;
+        --accent: #0969da;
+        --border: #d0d7de;
+      }
+    }
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 28px 24px;
+    }
+    h1 { margin-top: 0; font-size: 1.75rem; }
+    h2 { margin-top: 1.75rem; font-size: 1.15rem; color: var(--accent); }
+    p, li { color: var(--text); }
+    .meta { color: var(--muted); font-size: 0.9rem; margin-bottom: 1.25rem; }
+    code {
+      background: rgba(110, 118, 129, 0.15);
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 0.9em;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy — Power to the Wrist</h1>
+    <p class="meta">
+      Developer: <strong>FixedItLabs</strong> • Package: <code>power.to.the.wrist</code><br />
+      Effective Date: December 7, 2026 • Contact: <a href="mailto:fixeditlabs@gmail.com">fixeditlabs@gmail.com</a>
+    </p>
+
+    <p>
+      <strong>Power to the Wrist</strong> is an independent third-party Wear OS and Android companion application
+      for Tesla vehicles. It is not affiliated with, endorsed by, or sponsored by Tesla, Inc.
+      This Privacy Policy explains what information the app processes, why it is needed, and how it is protected.
+    </p>
+
+    <h2>1. Local Watch Key (Free Preview &amp; Lifetime BLE/NFC Unlock)</h2>
+    <ul>
+      <li><strong>On-Device Only:</strong> Your Vehicle Identification Number (VIN), vehicle nickname, BLE MAC address, and Android Keystore ECDSA P-256 cryptographic keys are stored exclusively on your Watch and Phone.</li>
+      <li><strong>No External Transmission:</strong> Local BLE and NFC vehicle commands communicate directly between your Wear OS watch and your vehicle without passing through any FixedItLabs server.</li>
+      <li><strong>Android Location &amp; Bluetooth Permissions:</strong> Android and Wear OS require <code>ACCESS_FINE_LOCATION</code>, <code>BLUETOOTH_SCAN</code>, and <code>BLUETOOTH_CONNECT</code> solely to discover and connect to nearby Tesla BLE beacons. Power to the Wrist does <strong>not</strong> read, store, collect, or transmit your GPS location.</li>
+    </ul>
+
+    <h2>2. Optional Cloud Pro &amp; Cloud Ultra Features</h2>
+    <p>
+      If you choose to connect your Tesla account for <strong>Cloud Pro</strong> (remote watch controls) or
+      <strong>Cloud Ultra</strong> (OpenClaw MCP, Home Assistant REST API, and daily vehicle health snapshots):
+    </p>
+    <ul>
+      <li><strong>Encrypted Transit &amp; Storage:</strong> Requests are sent over HTTPS (<code>https://power-to-the-wrist-api.fixeditlabs.workers.dev</code>) to Tesla's official Fleet API. For Cloud Ultra, your Tesla OAuth tokens are encrypted at rest using AES-256-GCM inside Cloudflare D1, and personal automation keys (<code>ptw_live_...</code>) are stored only as irreversible SHA-256 hashes.</li>
+      <li><strong>Telemetry &amp; Health Snapshots:</strong> Cloud Ultra stores non-location vehicle health metrics (battery state of charge, estimated/rated range, odometer, tire pressure PSI, cabin/outside temperature, charging kWh, firmware version, and closure status) for your enrolled household vehicles (up to 2 VINs) so you can view trends and receive alerts.</li>
+      <li><strong>No GPS Route Tracking:</strong> Power to the Wrist does <strong>not</strong> record or store per-drive GPS routes or location history.</li>
+      <li><strong>No Ads or Data Selling:</strong> We never sell, rent, or share your data with advertisers, data brokers, or third-party analytics SDKs.</li>
+    </ul>
+
+    <h2>3. Google Play Billing</h2>
+    <p>
+      In-app purchases and subscriptions (<code>local_watch_key_unlock</code>, <code>cloud_pro_monthly</code>,
+      <code>cloud_pro_yearly</code>, <code>cloud_ultra_monthly</code>, <code>cloud_ultra_yearly</code>) are processed
+      by Google Play. FixedItLabs does not receive or store your credit card or payment details.
+    </p>
+
+    <h2>4. Data Retention &amp; Deletion</h2>
+    <ul>
+      <li><strong>Local Data:</strong> Uninstalling the phone/watch apps or removing a vehicle inside the app immediately deletes local VINs and keys from that device.</li>
+      <li><strong>Cloud Data:</strong> You can revoke automation API keys or disconnect your Tesla account at any time in the Phone Companion app. To request full deletion of your Cloud Ultra D1 account record and health snapshot history, email <a href="mailto:fixeditlabs@gmail.com">fixeditlabs@gmail.com</a> from your account email with your Tesla VIN(s).</li>
+    </ul>
+
+    <h2>5. Changes to This Policy</h2>
+    <p>
+      We may update this Privacy Policy as features evolve. Material changes will be reflected by updating the
+      Effective Date at the top of this page.
+    </p>
+  </main>
+</body>
+</html>
